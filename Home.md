@@ -13,7 +13,8 @@ During late evening time where technical/security staffs required to do walk aro
 
 At times of emergency like fire outbreak, staffs are required to perform a manual and visual check on all the laboratories and tutorial rooms to ensure everyone is evacuated. But at a certain time, there might be some mischievous students may be hiding somewhere and even return back to the rooms/laboratories without anyone noticing.  Quoting from Murphy’s Law, “Anything that can go wrong will go wrong”.
 
-The solution I am proposing is help to address the following issues:
+## Solution
+The solution we are proposing which will help to address the following issues:
 
 -	Projector is not switched off after used hence causes electricity and lamp hour wastage.
 -	Security monitoring during emergency evacuation, mischievous acts or security breaches cases, to know whether anyone are left in the laboratories and tutorial rooms.
@@ -25,4 +26,3 @@ The features will include monitoring the temperature of the projectors and users
 This solution also helps to perform security monitoring of the motion in the laboratories and tutorial rooms for security monitoring in case of emergency evacuation. The solution will include a camera which will take images/videos when motion is sensed, this serves for security monitoring for any security breaches cases like stealing or mischievous acts. 
 
 With this solution, security or technical staffs will have eased when the number of laboratories and tutorial rooms required to be closed during late evening time. This may in turn help the administration team in calculating the laboratories and tutorial rooms’ utilization hours to know whether the number of hours for each laboratory or tutorial room is well occupied.  
-
