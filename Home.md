@@ -31,5 +31,5 @@ With this solution, security or technical staffs will have eased when the number
 
 ![](https://cloud.githubusercontent.com/assets/16275036/11787484/dcf1bd78-a2c6-11e5-81b6-ee1b545fc8ef.png)
 
-# Additional Package install:
-# - APT-GET INSTALL SSMTP FSWEBCAM MPACK
+Additional Package install:
+- APT-GET INSTALL SSMTP FSWEBCAM MPACK
