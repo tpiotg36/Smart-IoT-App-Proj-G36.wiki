@@ -29,4 +29,4 @@ With this solution, security or technical staffs will have eased when the number
 
 ###PROJECT PHYSICAL SETUP  
 
-![](https://cloud.githubusercontent.com/assets/16275036/11787332/07a563a4-a2c6-11e5-991a-b7b1b0266936.png)
+![](https://cloud.githubusercontent.com/assets/16275036/11787484/dcf1bd78-a2c6-11e5-81b6-ee1b545fc8ef.png)
