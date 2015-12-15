@@ -26,10 +26,3 @@ The features will include monitoring the temperature of the projectors and users
 This solution also helps to perform security monitoring of the motion in the laboratories and tutorial rooms for security monitoring in case of emergency evacuation. The solution will include a camera which will take images/videos when motion is sensed, this serves for security monitoring for any security breaches cases like stealing or mischievous acts. 
 
 With this solution, security or technical staffs will have eased when the number of laboratories and tutorial rooms required to be closed during late evening time. This may in turn help the administration team in calculating the laboratories and tutorial rooms’ utilization hours to know whether the number of hours for each laboratory or tutorial room is well occupied.
-
-###PROJECT PHYSICAL SETUP  
-
-![](https://cloud.githubusercontent.com/assets/16275036/11787484/dcf1bd78-a2c6-11e5-81b6-ee1b545fc8ef.png)
-
-Additional Package install:
-- APT-GET INSTALL SSMTP FSWEBCAM MPACK
